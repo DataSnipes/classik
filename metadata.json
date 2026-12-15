@@ -1,0 +1,6 @@
+{
+  "name": "Classroom Smartboard",
+  "description": "A distraction-free classroom smartboard idle clock and period countdown display with automatic seasonal holiday and classic themes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
